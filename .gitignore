@@ -1,0 +1,13 @@
+API_DISABLED.local
+.secrets/
+.letta/
+.venv/
+.capsule/
+external/
+benchmark_results/
+.github-upload/
+__pycache__/
+*.py[cod]
+*.sqlite*
+.coverage
+.pytest_cache/

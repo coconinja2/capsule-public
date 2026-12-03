@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capsule-memory"
+version = "0.1.0"
+description = "Evidence-grounded context continuity for long-running LLM agents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5"]
+bench = [
+  "beautifulsoup4>=4.14", "html2text>=2025.4", "ijson>=3.4",
+  "nltk>=3.10", "numpy>=2", "pyyaml>=6", "requests>=2.34",
+  "scipy>=1.18", "tenacity>=9", "tqdm>=4.70", "transformers>=5.0",
+  "wonderwords>=3", "tiktoken>=0.9,<1",
+]
+
+[project.scripts]
+capsule = "capsule.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+

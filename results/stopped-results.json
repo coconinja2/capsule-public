@@ -1,0 +1,61 @@
+{
+  "status": "Stopped at user request; API access disabled",
+  "stopped_date": "2026-11-26",
+  "user_reported_usage": {
+    "tokens": 34000000,
+    "usd": 95,
+    "source": "User report, not independently audited billing"
+  },
+  "full_baseline": {
+    "model": "gpt-4.1-2025-04-14",
+    "correct": 373,
+    "judged": 500,
+    "accuracy": 0.746
+  },
+  "latest_full_attempt": {
+    "model": "gpt-5.4-2026-03-05",
+    "correct": 468,
+    "judged": 496,
+    "expected": 500,
+    "unscored": 4,
+    "complete": false,
+    "maximum_possible_correct": 472,
+    "beats_published_hindsight": false
+  },
+  "hindsight": {
+    "published_correct": 473,
+    "total": 500,
+    "published_accuracy": 0.946,
+    "same_openai_judge_correct": 469,
+    "same_openai_judge_accuracy": 0.938
+  },
+  "development_results": {
+    "gpt41_raw_8k": 80,
+    "gpt41_raw_44k": 86,
+    "gpt41_replay_44k": 87,
+    "gpt41_recollection": 85,
+    "gpt54_raw_44k": 90,
+    "gpt54_replay_44k": 97,
+    "gpt55_replay_44k": 95,
+    "denominator": 100
+  },
+  "compact_development_attempt": {
+    "correct": 90,
+    "judged": 93,
+    "expected": 100,
+    "complete": false
+  },
+  "judge": "gpt-4o-2024-08-06",
+  "limitations": [
+    "Full candidate incomplete; no completed full-score claim.",
+    "Development and full results must not be pooled or substituted.",
+    "Different answer models and budgets prevent a controlled system-superiority claim.",
+    "No further model calls or benchmarks are authorized."
+  ],
+  "disabled_controls": [
+    "No running benchmark process found",
+    "API_DISABLED marker",
+    "Runtime request guards",
+    "Active key file moved to inactive filename within ignored .secrets directory"
+  ]
+}

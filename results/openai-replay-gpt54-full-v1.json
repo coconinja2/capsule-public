@@ -1,0 +1,48 @@
+{
+  "benchmark": "LongMemEval-S",
+  "expected": 500,
+  "answered": 496,
+  "judged": 496,
+  "correct": 468,
+  "accuracy_over_all_questions": 0.936,
+  "complete": false,
+  "by_type": {
+    "single-session-user": {
+      "total": 70,
+      "answered": 70,
+      "judged": 70,
+      "correct": 69
+    },
+    "multi-session": {
+      "total": 133,
+      "answered": 133,
+      "judged": 133,
+      "correct": 118
+    },
+    "single-session-preference": {
+      "total": 30,
+      "answered": 30,
+      "judged": 30,
+      "correct": 27
+    },
+    "temporal-reasoning": {
+      "total": 133,
+      "answered": 133,
+      "judged": 133,
+      "correct": 130
+    },
+    "knowledge-update": {
+      "total": 78,
+      "answered": 77,
+      "judged": 77,
+      "correct": 71
+    },
+    "single-session-assistant": {
+      "total": 56,
+      "answered": 53,
+      "judged": 53,
+      "correct": 53
+    }
+  },
+  "note": "Unjudged cases count as zero in the all-question denominator. Published Hindsight uses a different reader and judge."
+}

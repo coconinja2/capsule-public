@@ -1,0 +1,10 @@
+{
+  "expected": 500,
+  "judged": 500,
+  "correct": 469,
+  "accuracy_over_all_questions": 0.938,
+  "complete": true,
+  "published_correct": 473,
+  "published_accuracy": 0.946,
+  "judge": "gpt-4o-2024-08-06"
+}
